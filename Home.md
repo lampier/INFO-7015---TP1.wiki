@@ -31,7 +31,7 @@ Para reprodução basta acessar a pasta FIG9 e seguir os passos abaixo:
 
 `sudo sh download_dependencies.sh`
 
-`sudo sh run.sh`
+`sudo sh run.sh s`
 
 O primeiro comando irá realizar o downloads de algumas bibliotecas utilizadas para o experimento enquanto o segundo comando irá executar o código para gerar a Figura 9 como output. Para plotar a imagem acima foi utilizado a biblioteca matplotlib.
 
