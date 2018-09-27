@@ -13,10 +13,20 @@
 
 # Reprodução da Figura 9
 
+A Figura 9 do artigo avalia o número de caminhos mais curtos de cada link individual, classificando do menor para o maior número para gerar a função crescente do passo.
+
 Para a reprodução da Figura 9 utilizamos como parametros 320 servers e 16 switches. Ao tentar aumentar o número de servers e switches encontrei erros na execução do código ou simplesmente a aplicação não respondia, mesmo deixando algumas horas para verificar, processamento e memória oscilavam de tempos em tempos, mas nenhum output foi gerado.
+
 ![](https://github.com/lampier/INFO-7015---TP1/blob/master/FIG9/figure_9.png)
 
+Para plotar a imagem acima foi utilizado a biblioteca matplotlib. 
 
+Para reprodução basta acessar a pasta FIG9 e seguir os passos abaixo:
+
+`sudo sh download_dependencies.sh`
+`sudo sh run.sh`
+
+O primeiro comando irá realizar o downloads de algumas bibliotecas utilizadas para o experimento enquanto o segundo comando irá executar o código para gerar a Figura 9 como output.
 # Reprodução da Tabela 1
 
 # Dificuldades encontradas
