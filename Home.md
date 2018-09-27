@@ -19,14 +19,14 @@ Para a reprodução da Figura 9 utilizamos como parametros 320 servers e 16 swit
 
 ![](https://github.com/lampier/INFO-7015---TP1/blob/master/FIG9/figure_9.png)
 
-Para plotar a imagem acima foi utilizado a biblioteca matplotlib. 
-
 Para reprodução basta acessar a pasta FIG9 e seguir os passos abaixo:
 
 `sudo sh download_dependencies.sh`
+
 `sudo sh run.sh`
 
-O primeiro comando irá realizar o downloads de algumas bibliotecas utilizadas para o experimento enquanto o segundo comando irá executar o código para gerar a Figura 9 como output.
+O primeiro comando irá realizar o downloads de algumas bibliotecas utilizadas para o experimento enquanto o segundo comando irá executar o código para gerar a Figura 9 como output. Para plotar a imagem acima foi utilizado a biblioteca matplotlib.
+
 # Reprodução da Tabela 1
 
 # Dificuldades encontradas
