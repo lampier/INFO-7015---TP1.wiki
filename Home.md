@@ -6,7 +6,7 @@ A alternativa apresentada é a topologia Jellyfish, uma interconexão de rede de
 
 Em suma, o artigo mostra uma quebra de tradição ao utilizar o Jellyfish em um Data Center, mostrando que ele pode ser mais eficiente e suportar mais servers do que a Fat-tree, e por permitir uma fácil expansão da rede.
 
-
+![](https://en.wikipedia.org/wiki/File:802d1aqECMP_(cropped).gif)
 
 # Ambiente do Experimento
 
