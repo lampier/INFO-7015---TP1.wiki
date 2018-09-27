@@ -26,13 +26,13 @@ Para este trabalho foi proposta a reprodução da Figura 9 e Tabela 1 que se enc
 
 ## Mecanismos de roteamento
 
-**K-shortest paths (KSP)**
+**K-shortest paths (KSP):** Este mecanismo de roteamento retorna os caminhos mais curtos entre um par de origem e destino.
 
-**Equal-cost multi-path routing (ECMP)**
+**Equal-cost multi-path routing (ECMP):** Este mecanismo é utilizado para rotear pacotes ao longo de diversos caminhos de mesmo custo, considerando os melhores caminhos, com o objetivo de obter um compartilhamento de carga de link quase igualmente distribuído.
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/802d1aqECMP_%28cropped%29.gif/522px-802d1aqECMP_%28cropped%29.gif)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/802d1aqECMP_%28cropped%29.gif/522px-802d1aqECMP_%28cropped%29.gif) Exemplo ECMP.
 
-**MPCP**
+**MPTCP:** 
 
 
 
