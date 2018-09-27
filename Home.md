@@ -57,7 +57,17 @@ O primeiro comando irá realizar o downloads de algumas bibliotecas utilizadas p
 
 ##  Reprodução da Tabela 1
 
+O roteamento por multicaminhos é uma técnica de roteamento do uso de diversos caminhos alternativos por meio de uma rede, o que pode gerar vários benefícios, como tolerância a falhas, maior largura de banda ou segurança aprimorada. Na tabela 1 do artigo, os autores 
+
+Para realizar o cálculo do throughput foi utilizado o iperf, onde foram enviados fluxos entre os host dependendo do experimento (1 ou 8). Para obter os resultados de forma mais rápida, os fluxos foram executados em 3 rounds ao invés de 5 como estava no artigo. Ao final do script é computado o throughput total dos fluxos e gerado um arquivo. Também foi utilizado o bwn-ng, caso o iperf não conseguisse executar os fluxos. Ambos os logs (parciais) se encontram na pasta de resultados e na raiz o resultado final.
+
+Os parâmetros utilizados para este experimento tanto para fat-tree quanto jellyfish foram 16 hosts e 20 switches. A imagem abaixo representa a topologia fat-tree com pod = 4. Ao tentar realizar um experimento com uma pod > 4 não obtive sucesso, sempre retornava erros e não consegui realizar um workaround.
+
 ![Fat-tree - POD 4](https://www.researchgate.net/profile/Fawaz_Bokhari/publication/283841929/figure/fig5/AS:423930075848704@1478084214015/Simple-fat-tree-topology-Using-the-two-level-routing-tables-packets-from-source.png)
+
+Conforme a tabela abaixo, o fluxo 1 é o que mais se distancia da tabela apresentada no artigo, acredito que pelo fato de que temos um número tão pequeno de servidores o Jellyfish não conseguiu aproveitar sua maior vantagem sobre o fat-tree, que seria uma menor distância média entre os servidores.
+
+Como os autores afirmam no artigo, os benefícios de k-shortest-paths vem do fato de que ele oferece muito mais diversidade de caminhos que o ECMP. Mas de acordo com os resultados de diversidade de caminhos anteriores, os k-shortest-paths não têm muita vantagem de diversidade de caminho sobre o ECMP quando a topologia é tão pequena quanto a nossa. 
 
 ![](https://github.com/lampier/INFO-7015---TP1/blob/master/TAB1/tab1.png)
 
