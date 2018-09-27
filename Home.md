@@ -59,6 +59,8 @@ O primeiro comando irá realizar o downloads de algumas bibliotecas utilizadas p
 
 ![Fat-tree - POD 4](https://www.researchgate.net/profile/Fawaz_Bokhari/publication/283841929/figure/fig5/AS:423930075848704@1478084214015/Simple-fat-tree-topology-Using-the-two-level-routing-tables-packets-from-source.png)
 
+![](https://github.com/lampier/INFO-7015---TP1/blob/master/TAB1/tab1.png)
+
 Não consegui reproduzir os resultados para o MPTCP devido a sua complexidade de configuração, realizei alguns testes, porém sem sucesso.
 
 Para reprodução basta acessar a pasta TAB1 e seguir os passos abaixo:
