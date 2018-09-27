@@ -30,7 +30,9 @@ Para este trabalho foi proposta a reprodução da Figura 9 e Tabela 1 que se enc
 
 * **Equal-cost multi-path routing (ECMP):** Este mecanismo é utilizado para rotear pacotes ao longo de diversos caminhos de mesmo custo, considerando os melhores caminhos, com o objetivo de obter um compartilhamento de carga de link quase igualmente distribuído.
 
-![Exemplo ECMP](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/802d1aqECMP_%28cropped%29.gif/522px-802d1aqECMP_%28cropped%29.gif))
+![Exemplo ECMP](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/802d1aqECMP_%28cropped%29.gif/522px-802d1aqECMP_%28cropped%29.gif)
+
+Exemplo ECMP
 
 * **MPTCP:**  Este mecanismo assume que ambos os pares (origem,destino) são modificados, e que um ou ambos os pares
 tem vários endereços, o que geralmente resulta em diferentes caminhos de rede que são pelo menos parcialmente divergentes. Não conseguimos replicar este mecanismo, mais informações na sessão de Dificuldades.
@@ -42,7 +44,8 @@ Através dos experimentos de roteamento e controle de congestionamento realizado
 
 Para a reprodução da Figura 9 utilizamos como parametros 320 servers e 16 switches. Ao tentar aumentar o número de servers e switches encontrei erros na execução do código ou simplesmente a aplicação não respondia, mesmo deixando algumas horas para verificar, processamento e memória oscilavam de tempos em tempos, mas nenhum output foi gerado. A figura reproduzida não é uma reprodução fiel, pois seus parametros diferem dos que foram usando no experimento original, porém assemelha bastante ao padrão da figura do artigo.
 
-![Fat-tree - POD 4](https://github.com/lampier/INFO-7015---TP1/blob/master/FIG9/figure_9.png)
+![](https://github.com/lampier/INFO-7015---TP1/blob/master/FIG9/figure_9.png)
+
 
 Para reprodução basta acessar a pasta FIG9 e seguir os passos abaixo:
 
@@ -54,7 +57,7 @@ O primeiro comando irá realizar o downloads de algumas bibliotecas utilizadas p
 
 ##  Reprodução da Tabela 1
 
-![](https://www.researchgate.net/profile/Fawaz_Bokhari/publication/283841929/figure/fig5/AS:423930075848704@1478084214015/Simple-fat-tree-topology-Using-the-two-level-routing-tables-packets-from-source.png)
+![Fat-tree - POD 4](https://www.researchgate.net/profile/Fawaz_Bokhari/publication/283841929/figure/fig5/AS:423930075848704@1478084214015/Simple-fat-tree-topology-Using-the-two-level-routing-tables-packets-from-source.png)
 
 Não consegui reproduzir os resultados para o MPTCP devido a sua complexidade de configuração, realizei alguns testes, porém sem sucesso.
 
