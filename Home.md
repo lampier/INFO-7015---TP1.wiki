@@ -1,6 +1,7 @@
 # Crítica ao artigo
 
 
+
 # Ambiente do Experimento
 
 **Processador:** Intel(R) Core(TM) i5-2410M CPU @ 2.30GHz
@@ -21,7 +22,7 @@ Para este trabalho foi proposta a reprodução da Figura 9 e Tabela 1 que se enc
 
 Através dos experimentos de roteamento e controle de congestionamento realizados no artigo, os autores mostram que o ECMP não oferece um "path diversity" suficiente para o Jellyfish, e para utilizar toda sua capacidade ele necessita utilizar caminhos mais longos. A Figura 9 do artigo avalia o número de caminhos mais curtos de cada link individual, classificando do menor para o maior número para gerar a função crescente do passo.
 
-Para a reprodução da Figura 9 utilizamos como parametros 320 servers e 16 switches. Ao tentar aumentar o número de servers e switches encontrei erros na execução do código ou simplesmente a aplicação não respondia, mesmo deixando algumas horas para verificar, processamento e memória oscilavam de tempos em tempos, mas nenhum output foi gerado.
+Para a reprodução da Figura 9 utilizamos como parametros 320 servers e 16 switches. Ao tentar aumentar o número de servers e switches encontrei erros na execução do código ou simplesmente a aplicação não respondia, mesmo deixando algumas horas para verificar, processamento e memória oscilavam de tempos em tempos, mas nenhum output foi gerado. A figura reproduzida não é uma reprodução fiel, pois seus parametros diferem dos que foram usando no experimento original, porém assemelha bastante ao padrão da figura do artigo.
 
 ![](https://github.com/lampier/INFO-7015---TP1/blob/master/FIG9/figure_9.png)
 
@@ -36,3 +37,23 @@ O primeiro comando irá realizar o downloads de algumas bibliotecas utilizadas p
 ##  Reprodução da Tabela 1
 
 # Dificuldades encontradas
+
+Além de fazer um tempo que não programava em python e lidar com Mininet, as fontes encontradas para realizar as reproduções do que foi proposto eram antigas, datando de uns 4 anos atrás. Esses fatores difucultaram a reprodução dos resultados esperados e foi perdido muito tempo com erros de biblioteca no python, revisão de código (pois algumas funções estavam depreciadas ou os parametros utilizados foram modificados), tentativa e erro ao tentar reproduzir as figuras não tendo detalhadamente as configurações utilizadas pelos autores do artigo.
+
+No começo do trabalho deparei que o Mininet não estava conseguindo pingar durante os experimentos. Ao conversar com o colega de turma Fábio Engel, que estava tendo o mesmo problema, foi dito que os controladores padrão do Mininet não lidam muito bem com topologias em loop, que era o nosso caso. Ao pesquisar no FAQ do Mininet[2] confirmei o comentário do colega e busquei utilizar o controlador POX para o trabalho.
+
+Este trabalho foi construído a partir dos repositórios abaixo:
+
+https://bitbucket.org/maunarvaez/cs244-hw3.git
+https://github.com/ctuong/CS244.git 
+
+O primeiro repositório foi utilizado para a criação da Figura 9 com alterações para poder suportar o máximo de servers e switches que a minha máquina suportava. Já o segundo foi utilizado para criação da Tabela 1, porém com o insucesso de implementar o MPTCP. 
+
+Tentativas para fazer o MPTCP funcionar com base nos links:
+http://csie.nqu.edu.tw/smallko/sdn/mptcp-test.htm
+https://github.com/bocon13/mptcp_setup
+
+# Referências
+[1]Ankit Singla, Chi-Yao Hong, Lucian Popa, and P. Brighten Godfrey. 2011. Jellyfish: networking data centers, randomly. In Proceedings of the 3rd USENIX conference on Hot topics in cloud computing (HotCloud'11). USENIX Association, Berkeley, CA, USA, 12-12.
+
+[2] Mininet FAQ - https://github.com/mininet/mininet/wiki/FAQ#ethernet-loops
