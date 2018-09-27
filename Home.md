@@ -37,6 +37,24 @@ O primeiro comando irá realizar o downloads de algumas bibliotecas utilizadas p
 
 ##  Reprodução da Tabela 1
 
+Para reprodução basta acessar a pasta TAB1 e seguir os passos abaixo:
+
+Descompacte o arquivo zip:
+`unzip TAB1.zip`
+
+Instalar dependências necessárias
+`sudo sh install.sh`
+
+Para executar o experimento com Jellyfish:
+`sudo sh run-jf.sh`
+
+Para executar o experimento com Fat-Tree:
+`sudo mn -c`
+`sudo python lib/pox.py DCController --topo=ft,4 --routing=ECMP`
+`sudo sh run_ft.sh`
+
+Serão gerados arquivos por topologia e flow informando o throughput total correspondente.
+
 # Dificuldades encontradas
 
 Além de fazer um tempo que não programava em python e lidar com Mininet, as fontes encontradas para realizar as reproduções do que foi proposto eram antigas, datando de uns 4 anos atrás. Esses fatores difucultaram a reprodução dos resultados esperados e foi perdido muito tempo com erros de biblioteca no python, revisão de código (pois algumas funções estavam depreciadas ou os parametros utilizados foram modificados), tentativa e erro ao tentar reproduzir as figuras não tendo detalhadamente as configurações utilizadas pelos autores do artigo.
