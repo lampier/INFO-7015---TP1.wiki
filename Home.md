@@ -2,9 +2,9 @@
 
 Com o crescimento acelerado das redes de computadores há uma necessidade de manter e/ou melhorar a qualidade de seus serviços. O artigo “Jellyfish: networking data centers, randomly” propõe que seja utilizada uma topologia diferente da fat-tree, que é comumente utilizada em data centers, uma estrutura hierárquica que atribui maior peso ou, neste caso, mais vizinhos à medida que o nó se aproxima da raiz. 
 
-A alternativa apresentada é a topologia Jellyfish, uma interconexão de rede de alta capacidade que adota topologia de um grafo aleatório e produz naturalmente a expansão incremental, além de que  grafos aleatórios têm um throughput maior, pois têm menor comprimento médio do caminho em comparação com a fat-tree.
+A alternativa apresentada é a topologia Jellyfish, uma interconexão de rede de alta capacidade que adota topologia de um grafo aleatório e produz naturalmente a expansão incremental. Estes grafos aleatórios têm um throughput maior, pois têm menor comprimento médio do caminho em comparação com a fat-tree.
 
-Em suma, o artigo mostra uma quebra de tradição ao utilizar o Jellyfish em um Data Center, mostrando que ele pode ser mais eficiente e suportar mais servers do que a Fat-tree, e por permitir uma fácil expansão da rede.
+Em suma, o artigo mostra uma quebra de tradição ao utilizar o Jellyfish em um Data Center, mostrando que ele pode ser mais eficiente, suportar mais servers, e por permitir uma fácil expansão da rede comparado ao Fat-tree. Para expansão da rede tendo a topologia fat-tree o custo seria muito elevado, pois seria necessário realizar troca e posicionamento de novos dispositivos, além de realizar uma reestruturação do cabeamento entre eles.
 
 
 # Ambiente do Experimento
