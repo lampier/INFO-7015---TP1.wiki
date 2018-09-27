@@ -40,17 +40,23 @@ O primeiro comando irá realizar o downloads de algumas bibliotecas utilizadas p
 Para reprodução basta acessar a pasta TAB1 e seguir os passos abaixo:
 
 Descompacte o arquivo zip:
+
 `unzip TAB1.zip`
 
 Instalar dependências necessárias
+
 `sudo sh install.sh`
 
 Para executar o experimento com Jellyfish:
+
 `sudo sh run-jf.sh`
 
 Para executar o experimento com Fat-Tree:
+
 `sudo mn -c`
+
 `sudo python lib/pox.py DCController --topo=ft,4 --routing=ECMP`
+
 `sudo sh run_ft.sh`
 
 Serão gerados arquivos por topologia e flow informando o throughput total correspondente.
