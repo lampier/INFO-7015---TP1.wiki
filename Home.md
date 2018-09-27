@@ -47,6 +47,24 @@ Instalar dependências necessárias
 
 `sudo sh install.sh`
 
+No arquivo jellyfish.py altere as linhas abaixo para o path de sua máquina. Este comando é uma garantia para que o Python consiga ler as libs dentro do diretório adequadamente.
+
+De:
+
+`sys.path.append('/home/jarbas/Downloads/CS244-master1/pox')`
+
+`sys.path.append('/home/jarbas/Downloads/CS244-master1/riplpox')`
+
+`sys.path.append('/home/jarbas/Downloads/CS244-master1/ripl')`
+
+Para:
+
+`sys.path.append('SEUPATHAQUI/TAB1/pox')`
+
+`sys.path.append('SEUPATHAQUI/TAB1/riplpox')`
+
+`sys.path.append('SEUPATHAQUI/TAB1/ripl')`
+
 Para executar o experimento com Jellyfish:
 
 `sudo sh run-jf.sh`
