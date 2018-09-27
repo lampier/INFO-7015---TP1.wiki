@@ -6,7 +6,6 @@ A alternativa apresentada é a topologia Jellyfish, uma interconexão de rede de
 
 Em suma, o artigo mostra uma quebra de tradição ao utilizar o Jellyfish em um Data Center, mostrando que ele pode ser mais eficiente e suportar mais servers do que a Fat-tree, e por permitir uma fácil expansão da rede.
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/802d1aqECMP_%28cropped%29.gif/522px-802d1aqECMP_%28cropped%29.gif)
 
 # Ambiente do Experimento
 
@@ -24,6 +23,18 @@ Em suma, o artigo mostra uma quebra de tradição ao utilizar o Jellyfish em um 
 # Reproduções
 
 Para este trabalho foi proposta a reprodução da Figura 9 e Tabela 1 que se encontram na sessão 5 do artigo supracitado.
+
+## Mecanismos de roteamento
+
+**K-shortest paths (KSP)**
+
+**Equal-cost multi-path routing (ECMP)**
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/802d1aqECMP_%28cropped%29.gif/522px-802d1aqECMP_%28cropped%29.gif)
+
+**MPCP**
+
+
 
 ## Reprodução da Figura 9
 
