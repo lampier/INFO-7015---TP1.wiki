@@ -4,7 +4,7 @@ Com o crescimento acelerado das redes de computadores há uma necessidade de man
 
 A alternativa apresentada é a topologia Jellyfish, uma interconexão de rede de alta capacidade que adota topologia de um grafo aleatório e produz naturalmente a expansão incremental, além de que  grafos aleatórios têm um throughput maior, pois têm menor comprimento médio do caminho em comparação com a fat-tree.
 
-Em suma, o artigo mostra uma quebra de tradição ao utilizar o Jellyfish em um Data Center, mostrando que ele pode ser mais eficiente do que a Fat-tree em alguns casos, e por permitir uma fácil expansão da rede.
+Em suma, o artigo mostra uma quebra de tradição ao utilizar o Jellyfish em um Data Center, mostrando que ele pode ser mais eficiente e suportar mais servers do que a Fat-tree, e por permitir uma fácil expansão da rede.
 
 
 
