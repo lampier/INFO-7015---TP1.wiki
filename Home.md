@@ -4,6 +4,7 @@
 
 # Ambiente do Experimento
 
+
 **Processador:** Intel(R) Core(TM) i5-2410M CPU @ 2.30GHz
 
 **Memória:** 6GB
