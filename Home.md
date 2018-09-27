@@ -37,6 +37,10 @@ O primeiro comando irá realizar o downloads de algumas bibliotecas utilizadas p
 
 ##  Reprodução da Tabela 1
 
+
+
+Não consegui reproduzir os resultados para o MPTCP devido a sua complexidade de configuração, realizei alguns testes, porém sem sucesso.
+
 Para reprodução basta acessar a pasta TAB1 e seguir os passos abaixo:
 
 Descompacte o arquivo zip:
