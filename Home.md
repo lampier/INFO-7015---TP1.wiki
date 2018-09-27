@@ -44,14 +44,14 @@ No começo do trabalho deparei que o Mininet não estava conseguindo pingar dura
 
 Este trabalho foi construído a partir dos repositórios abaixo:
 
-https://bitbucket.org/maunarvaez/cs244-hw3.git
-https://github.com/ctuong/CS244.git 
+1. https://bitbucket.org/maunarvaez/cs244-hw3.git
+2. https://github.com/ctuong/CS244.git 
 
 O primeiro repositório foi utilizado para a criação da Figura 9 com alterações para poder suportar o máximo de servers e switches que a minha máquina suportava. Já o segundo foi utilizado para criação da Tabela 1, porém com o insucesso de implementar o MPTCP. 
 
 Tentativas para fazer o MPTCP funcionar com base nos links:
-http://csie.nqu.edu.tw/smallko/sdn/mptcp-test.htm
-https://github.com/bocon13/mptcp_setup
+1. http://csie.nqu.edu.tw/smallko/sdn/mptcp-test.htm
+2. https://github.com/bocon13/mptcp_setup
 
 # Referências
 [1]Ankit Singla, Chi-Yao Hong, Lucian Popa, and P. Brighten Godfrey. 2011. Jellyfish: networking data centers, randomly. In Proceedings of the 3rd USENIX conference on Hot topics in cloud computing (HotCloud'11). USENIX Association, Berkeley, CA, USA, 12-12.
